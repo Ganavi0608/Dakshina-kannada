@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Booking / Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.39.7/dist/umd/supabase.min.js"></script>
+<script>
+  const SUPABASE_URL = "https://uhtvhtyakhlorabgwglm.supabase.co";
+  const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVodHZodHlha2hsb3JhYmd3Z2xtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTgzNTU2NzIsImV4cCI6MjA3MzkzMTY3Mn0.GE0iJjrE99np29HMI2Zjiv20b6COdBMHLmYk9SPa4L0"; // from Supabase > Project Settings > API
+  const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+</script>
+
+<body>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="hotels.html">Hotels & Stays</a>
+    <a href="events.html">Events</a>
+    <a href="booking.html">Booking</a>
+</nav>
+
+<div class="container">
+    <h2 id="formTitle">Booking / Registration</h2>
+    <form id="bookingForm">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <input type="date" name="date" required>
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<script src="booking.js"></script>
+</body>
+</html>
